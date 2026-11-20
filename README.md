@@ -23,6 +23,8 @@ _Backgrounds_ is an application for macOS that allows you to create your own cus
 
 ⌨️ Command line for automation
 
+🔄 Seamless automatic updates powered by [_Patcher_](https://github.com/SAP/macos-app-patcher)
+
 💻 Runs on macOS 13 and newer
 
 <br/>
